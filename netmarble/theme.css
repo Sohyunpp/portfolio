@@ -1,7 +1,7 @@
 /* 넷마블 제출용 테마. ../assets/style.css 뒤에 불러오며 netmarble/ 페이지에만 적용됩니다. */
 :root{
-  --ink:#2b1a11; --ink-2:#4d4541; --muted:#6c6764; --faint:#8b8683;
-  --line:#e2e2e4; --line-2:#cfcfd3; --surface:#f1f1f3; --paper:#fff;
+  --ink:#1f1a17; --ink-2:#47423f; --muted:#6b6663; --faint:#8b8683;
+  --line:#e2e2e4; --line-2:#cfcfd3; --surface:#f5f5f6; --paper:#fff;
   --brown:#4a2a19; --brown-d:#351d10; --amber:#f5a800; --amber-t:#fff0cc;
   --navy:var(--brown); --navy-2:var(--brown-d);
   --blue:var(--brown); --blue-ink:var(--brown); --blue-tint:var(--surface);
@@ -49,7 +49,6 @@ section[id]{scroll-margin-top:84px}
 .home-sec{padding:84px 0 0}
 .home-sec-head{margin-bottom:26px}
 .home-sec-head h2{font-size:clamp(26px,2.9vw,34px);font-weight:800}
-.home-sec-head a,.text-arrow{border-bottom:2px solid var(--amber)}
 .home-sec:last-of-type{padding-bottom:96px}
 
 .fit-table{width:100%;border-collapse:collapse;border-top:2px solid var(--brown)}
@@ -59,8 +58,6 @@ section[id]{scroll-margin-top:84px}
 .fit-table td{color:var(--ink-2)}
 .fit-table .to{width:27%;font-weight:650;color:var(--ink)}
 .fit-table .links{width:13%;padding-right:0;font-weight:700}
-.fit-table .links a{display:block;width:max-content;color:var(--brown);text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:2px;text-underline-offset:5px}
-.fit-table .links a:hover{text-decoration-color:var(--brown)}
 
 .lead-project figure{border:1px solid var(--line);border-radius:8px;padding:28px;background:#fff}
 .lead-project img{display:block;width:100%;height:auto}
@@ -79,7 +76,6 @@ section[id]{scroll-margin-top:84px}
 .more-item .shot.photo{padding:0;overflow:hidden}
 .more-item .shot.photo img{object-fit:cover;object-position:top;mix-blend-mode:normal}
 .more-item h3{margin:18px 0 4px;font-size:20px;font-weight:750;line-height:1.4}
-.more-item h3 a:hover{text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:2px;text-underline-offset:5px}
 .more-item .venue{margin:0 0 10px;font-size:14.5px;color:var(--muted)}
 .more-item p{margin:0 0 10px;font-size:15.5px;color:var(--ink-2)}
 .more-item .res{margin:0;color:var(--ink);font-weight:650}
@@ -109,7 +105,6 @@ section[id]{scroll-margin-top:84px}
 .card-body{padding:0}
 .card-meta{font-size:14.5px;color:var(--muted)}
 .card-body h3{margin:4px 0;font-size:21px}
-.project-card:hover h3{text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:2px;text-underline-offset:5px}
 .cap-tag,.capability-tag{border-radius:4px;padding:4px 9px;background:var(--surface);color:var(--ink-2)}
 .cap-tag .ic,.capability-tag .ic{display:none}
 .card-apply{align-items:baseline;font-size:14.5px;line-height:1.5}
@@ -238,9 +233,101 @@ footer a{border-radius:6px;color:#fff}
 }
 @media (max-width:360px){.nm-hero h1{font-size:28px}}
 
-/* Journal metrics */
-.journal-metrics{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;color:var(--ink-2);font-size:14px;line-height:1.5;font-weight:650}
-.journal-metrics a{color:var(--brown);text-decoration:underline;text-underline-offset:3px;border-bottom:0;padding:0}
-.journal-metrics.compact{font-size:13px;margin:5px 0 0}
-.detail-hero .journal-metrics{margin:8px 0 14px}
-@media(max-width:760px){.nm-lead br{display:none}.journal-metrics{gap:4px 12px}.nm-hero-content{max-width:100%}}
+
+/* ---------- 다듬기: 굵기, 여백, 버튼 통일 ---------- */
+h1,h2,h3,.nm-hero h1,.detail-hero h1,.subpage-title h1,.home-sec-head h2,.detail-section h2,.overview h2,.section-head h2,.about h2{font-weight:700;letter-spacing:-.03em}
+.nm-stats dd,.lead-facts dd,.more-item .res b,.key-stat b,.highlights b,.career-stat strong,.card-bottom strong,.impact-grid b{font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.logo,.logo-mark{font-weight:700}
+.navbar nav{font-weight:550}
+.navbar nav a[aria-current="page"]:not(.nav-cta){font-weight:700;box-shadow:inset 0 -2px 0 var(--brown)}
+
+/* 버튼은 모두 같은 상자 모양 */
+.button{padding:11px 18px;font-size:15px;font-weight:600;line-height:1.5;white-space:nowrap}
+.button:hover{background:var(--surface)}
+.home-sec-head{align-items:center}
+.home-sec-head .button{border:1px solid var(--line-2);font-size:15px;font-weight:600}
+.home-sec-head .button:hover{border-color:var(--brown)}
+.lead-body .button{margin-top:6px}
+.fit-table .links{width:17%}
+.fit-table .links a{display:inline-block;margin:0 6px 6px 0;padding:4px 11px;border:1px solid var(--line-2);border-radius:6px;background:#fff;font-size:14px;font-weight:600;color:var(--ink)}
+.fit-table .links a:hover{border-color:var(--brown);background:var(--surface)}
+.card-go{padding:8px 14px;border:1px solid var(--line-2);border-radius:6px;font-weight:600;color:var(--ink)}
+.project-card:hover .card-go{border-color:var(--brown);background:var(--brown);color:#fff}
+.more-item h3 a:hover,.lead-body h3 a:hover,.project-card:hover h3{color:#83522f}
+
+/* 저널 지표 */
+.journal-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.metric-box{display:inline-block;padding:5px 12px;border:1px solid var(--line-2);border-radius:6px;background:#fff;font-size:14px;line-height:1.5;color:var(--ink-2)}
+.metric-box b{margin-left:5px;font-weight:700;color:var(--brown)}
+a.metric-box:hover{border-color:var(--brown)}
+.journal-metrics.compact{margin:8px 0}
+.journal-metrics.compact .metric-box{padding:3px 10px;font-size:13.5px}
+.detail-hero .journal-metrics{margin:14px 0 0}
+
+/* 홈 첫 화면: 소개와 핵심 수치를 한 화면에 */
+.nm-hero{padding:76px 0 72px;background:var(--surface);border-bottom:1px solid var(--line)}
+.nm-hero .container{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:72px;align-items:center}
+.nm-hero h1{font-size:clamp(32px,3.7vw,46px);line-height:1.28}
+.nm-role{font-weight:600;color:var(--brown)}
+.nm-hero .button:not(.primary){background:#fff}
+.nm-stats{grid-template-columns:1fr 1fr;margin:0;border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden}
+.nm-stats div,.nm-stats div+div{padding:26px 22px 24px 24px;border:0}
+.nm-stats div:nth-child(even){border-left:1px solid var(--line)}
+.nm-stats div:nth-child(n+3){border-top:1px solid var(--line)}
+.nm-stats dd{font-size:clamp(23px,2.2vw,28px)}
+.nm-stats dt{margin-top:6px;font-size:14px}
+
+.fit-table,.project-grid,.publication-list,.result-kpis{border-top-width:1px;border-top-color:var(--ink)}
+.fit-table tbody th{font-size:17px;font-weight:700}
+.fit-table .to{font-weight:550}
+
+/* 대표 프로젝트는 하나의 패널로 */
+.lead-project{border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.lead-project figure{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:32px 36px}
+.lead-body{padding:32px 36px 36px;gap:28px 56px}
+.lead-body h3{margin:0 0 6px;font-size:clamp(22px,2.2vw,26px)}
+.lead-body .venue{margin:0;font-size:15px;color:var(--muted)}
+.lead-body .venue~p{margin-top:16px}
+.lead-facts{align-self:center}
+.lead-facts div{grid-template-columns:158px 1fr}
+.lead-facts dt{word-break:keep-all;text-wrap:balance}
+.lead-facts div:last-child{border-bottom:0}
+.more-item .shot{background:#fff;border:1px solid var(--line)}
+.more-item .shot img{mix-blend-mode:normal}
+.more-item .shot.photo{border-color:transparent}
+.more-item h3{font-weight:700}
+
+/* 프로젝트 목록: 이름표를 그림 밖으로 */
+.subpage-hero,.detail-hero{background:var(--surface)}
+.subpage-title h1{color:var(--ink)}
+.subpage-hero p{color:var(--ink-2)}
+#projects.projects{padding-top:34px}
+.project-card .card-visual,.project-card.feature-cover .card-visual{background:#fff!important;border:1px solid var(--line)}
+.card-visual img{padding:16px;mix-blend-mode:normal}
+.project-card.feature-cover .card-visual{border-color:transparent}
+.card-index{position:static;align-self:flex-start;margin-bottom:8px;padding:2px 10px;border-radius:4px;background:var(--brown);font-weight:650}
+.card-body h3{font-weight:700}
+.detail-hero .cap-tag{background:#fff;border:1px solid var(--line)}
+.apply-line{background:#fff;border-color:var(--line-2)}
+.apply-line:hover{border-color:var(--brown)}
+.project-use{border-left:3px solid var(--brown)}
+.toc a.active{border-left:2px solid var(--brown)}
+.pub-badge.first{background:var(--brown);color:#fff}
+.recognition li{font-weight:550}
+
+@media (max-width:1000px){
+  .nm-hero .container{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:760px){
+  .nm-lead br{display:none}
+  .nm-hero{padding:40px 0}
+  .nm-stats div,.nm-stats div+div{grid-column:auto!important;padding:18px 12px 16px 16px;border-bottom:0}
+  .nm-stats dd{font-size:21px}
+  .lead-project figure{padding:14px}
+  .lead-body{padding:22px 18px 24px}
+  .lead-facts div{grid-template-columns:140px 1fr;gap:12px}
+  .lead-facts dd{font-size:19px}
+  .fit-table .links{gap:0}
+  .home-sec-head{align-items:flex-start}
+}
+@media (max-width:360px){.nm-hero h1{font-size:27px}}
