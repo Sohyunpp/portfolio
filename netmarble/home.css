@@ -1,0 +1,95 @@
+
+
+/* Home: concise researcher profile and selected work */
+.nm-home .nm-hero{background:#fbf9f7;padding:64px 0;border-bottom:1px solid #eee8e4}
+.nm-home .hero-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.95fr);gap:clamp(30px,5vw,62px);align-items:center}
+.nm-home .nm-hero-content{min-width:0;max-width:none}
+.nm-home .nm-role{font-size:15px;margin-bottom:16px}
+.nm-home .nm-hero h1{font-size:clamp(31px,3.4vw,44px);line-height:1.25;letter-spacing:-.045em;font-weight:750;text-wrap:initial}
+.nm-home .nm-lead{font-size:16px;line-height:1.75;margin:20px 0 0;max-width:560px}
+.nm-home .actions{margin-top:25px;gap:9px}
+.nm-home .actions .button{padding:10px 15px;font-size:14px}
+.nm-home .achievement-overview{min-width:0;border:1px solid #e5ded8;border-radius:12px;background:#fff;padding:23px 24px 20px;box-shadow:0 3px 12px rgba(74,42,25,.035)}
+.nm-home .achievement-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.nm-home .achievement-head h2{font-size:18px;line-height:1.3;letter-spacing:-.02em;margin:0;font-weight:700}
+.nm-home .achievement-head a,.nm-home .section-link{display:inline-flex;align-items:center;gap:6px;color:var(--brown);font-size:14px;font-weight:650;white-space:nowrap;border:0;text-decoration:none}
+.nm-home .achievement-head a:hover,.nm-home .section-link:hover{color:#95633f}
+.nm-home .achievement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0}
+.nm-home .achievement-grid>div{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:18px 12px 14px 0}
+.nm-home .achievement-grid>div:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
+.nm-home .achievement-grid>div:nth-child(n+3){border-top:1px solid var(--line)}
+.nm-home .achievement-grid dt{order:2;font-weight:650;font-size:15px;color:var(--ink);line-height:1.3;margin-top:6px}
+.nm-home .achievement-grid dd{order:1;margin:0;line-height:1.05;font-variant-numeric:tabular-nums;font-size:clamp(30px,3vw,42px);font-weight:750;letter-spacing:-.045em;color:var(--brown)}
+.nm-home .achievement-grid dd span{font-size:17px;margin-left:3px;font-weight:650;letter-spacing:0}
+.nm-home .achievement-grid small{order:3;margin-top:5px;font-size:12px;line-height:1.45;color:var(--muted)}
+.nm-home .home-sec{padding:56px 0 0}
+.nm-home .home-sec-head{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
+.nm-home .home-sec-head h2{font-size:clamp(25px,2.6vw,31px);font-weight:750;letter-spacing:-.035em;margin:0}
+.nm-home .spotlight{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.nm-home .spotlight-visual{display:flex;justify-content:center;align-items:center;background:#f9f8f7;padding:22px;min-height:290px;border-right:1px solid var(--line)}
+.nm-home .spotlight-visual img{display:block;width:100%;height:auto;object-fit:contain}
+.nm-home .spotlight-body{padding:26px 28px 25px;min-width:0}
+.nm-home .spotlight-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:8px}
+.nm-home .project-name{font-size:14px;font-weight:750;letter-spacing:.015em;color:var(--brown)}
+.nm-home .status-tag{display:inline-flex;align-items:center;padding:3px 9px;border-radius:4px;background:#f4eee8;color:var(--brown);font-size:12px;font-weight:650}
+.nm-home .spotlight-body h3{font-size:clamp(22px,2.4vw,29px);line-height:1.25;margin:0 0 8px;letter-spacing:-.035em;font-weight:750;text-wrap:initial}
+.nm-home .spotlight-body h3 a,.nm-home .research-tile,.nm-home .project-links a{text-decoration:none;border-bottom:0}
+.nm-home .spotlight-body h3 a:hover{color:#83522f}
+.nm-home .spotlight-venue{font-size:13px;color:var(--muted);line-height:1.4;margin:0}
+.nm-home .spotlight-body .journal-metrics{gap:6px;margin:10px 0 0}
+.nm-home .spotlight-body .metric-box{font-size:12px;padding:4px 8px;line-height:1.3}
+.nm-home .spotlight-desc{font-size:15px;line-height:1.55;color:var(--ink-2);margin:15px 0 12px}
+.nm-home .spotlight-results{display:grid;grid-template-columns:1.45fr 1fr;gap:14px;border-top:1px solid var(--line);padding-top:13px;margin:0 0 16px}
+.nm-home .spotlight-results strong{display:block;color:var(--brown);font-weight:750;font-size:clamp(17px,2vw,24px);letter-spacing:-.04em;white-space:nowrap;line-height:1.15}
+.nm-home .spotlight-results span{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.nm-home .spotlight-body .button{font-size:13px;padding:8px 12px}
+.nm-home .research-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.nm-home .research-tile{display:grid;grid-template-columns:minmax(0,.67fr) minmax(0,1fr);min-height:154px;border:1px solid var(--line);border-radius:10px;overflow:hidden;color:var(--ink);background:#fff;transition:border-color .18s,box-shadow .18s}
+.nm-home .research-tile:hover{border-color:#c4a795;box-shadow:0 3px 12px rgba(74,42,25,.07)}
+.nm-home .tile-picture{display:flex;align-items:center;justify-content:center;background:#f9f8f7;padding:10px;border-right:1px solid var(--line);min-width:0}
+.nm-home .tile-picture img{display:block;width:100%;height:108px;object-fit:contain}
+.nm-home .tile-photo{padding:0;overflow:hidden}
+.nm-home .tile-photo img{height:100%;object-fit:cover;object-position:top}
+.nm-home .tile-content{position:relative;padding:16px 28px 15px 15px;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.nm-home .tile-venue{font-size:12px;line-height:1.45;color:var(--brown);font-weight:700;margin:0 0 6px}
+.nm-home .tile-venue span{font-weight:500;color:var(--muted);display:block}
+.nm-home .tile-content h3{font-size:16px;font-weight:700;line-height:1.35;letter-spacing:-.025em;margin:0 0 11px;text-wrap:initial}
+.nm-home .tile-result{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap;font-size:12px;color:var(--muted);line-height:1.4}
+.nm-home .tile-result b{color:var(--brown);font-size:18px;line-height:1;font-weight:750;white-space:nowrap}
+.nm-home .tile-arrow{position:absolute;right:12px;bottom:13px;font-size:16px;color:var(--brown)}
+.nm-home .expertise-section{padding-bottom:64px}
+.nm-home .expertise-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.nm-home .expertise-card{min-width:0;border:1px solid var(--line);border-radius:9px;padding:18px 15px;background:#fff;display:flex;flex-direction:column}
+.nm-home .expertise-card h3{display:flex;align-items:center;gap:7px;font-size:15px;font-weight:700;margin:0 0 8px;text-wrap:initial}
+.nm-home .expertise-card h3 .ic{color:var(--brown);font-size:17px}
+.nm-home .expertise-card p{font-size:13px;line-height:1.55;color:var(--muted);margin:0 0 14px;flex:1}
+.nm-home .project-links{display:flex;gap:5px;flex-wrap:wrap}
+.nm-home .project-links a{display:inline-flex;align-items:center;padding:4px 8px;border:1px solid #e5ded8;border-radius:5px;background:#f9f6f3;font-size:12px;font-weight:650;color:var(--brown)}
+.nm-home .project-links a:hover{background:#f0e7de;border-color:#bba08c}
+@media(max-width:930px){
+ .nm-home .hero-layout{grid-template-columns:minmax(0,1fr) minmax(0,.86fr);gap:25px}
+ .nm-home .nm-hero h1{font-size:clamp(29px,3.4vw,37px)}
+ .nm-home .achievement-overview{padding:18px}
+ .nm-home .expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .nm-home .research-tile{grid-template-columns:minmax(0,.5fr) minmax(0,1fr)}
+}
+@media(max-width:700px){
+ .nm-home .nm-hero{padding:38px 0}
+ .nm-home .hero-layout{grid-template-columns:minmax(0,1fr);gap:25px}
+ .nm-home .nm-hero h1{font-size:clamp(28px,6.3vw,38px)}
+ .nm-home .nm-lead{font-size:15px}
+ .nm-home .achievement-grid dd{font-size:36px}
+ .nm-home .achievement-grid>div:nth-child(even){padding-left:16px}
+ .nm-home .home-sec{padding:39px 0 0}
+ .nm-home .spotlight{grid-template-columns:minmax(0,1fr)}
+ .nm-home .spotlight-visual{border-right:0;border-bottom:1px solid var(--line);min-height:0;padding:18px}
+ .nm-home .spotlight-body{padding:21px}
+ .nm-home .spotlight-body h3 br{display:none}
+ .nm-home .research-tiles{grid-template-columns:minmax(0,1fr);gap:10px}
+ .nm-home .research-tile{grid-template-columns:minmax(0,.55fr) minmax(0,1fr);min-height:140px}
+ .nm-home .tile-content{padding:12px 27px 12px 12px}
+ .nm-home .expertise-grid{gap:9px}
+ .nm-home .expertise-card{padding:15px 12px}
+ .nm-home .expertise-section{padding-bottom:40px}
+}
+@media(max-width:365px){.nm-home .expertise-grid{grid-template-columns:1fr}.nm-home .home-sec-head h2{font-size:23px}.nm-home .section-link{font-size:12px}}
